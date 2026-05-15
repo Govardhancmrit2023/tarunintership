@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"surface-tint": "#adc7ff", "on-tertiary-fixed": "#001f24", "surface-bright": "#353a3e", "on-primary-fixed-variant": "#004493", "on-error-container": "#ffdad6", "outline-variant": "#414754", "on-secondary-fixed-variant": "#005320", "secondary-fixed": "#89fa9b", "inverse-on-surface": "#2d3135", "primary-fixed": "#d8e2ff", "inverse-surface": "#dfe3e8", "surface-variant": "#31353a", "on-tertiary-fixed-variant": "#004e59", "on-surface-variant": "#c1c6d6", "on-secondary-fixed": "#002108", "secondary-container": "#30a550", "on-secondary-container": "#003210", "on-surface": "#dfe3e8", "surface-container-lowest": "#0a0f13", "surface-container": "#1c2024", "surface-dim": "#101418", "tertiary-container": "#008393", "surface-container-low": "#181c20", "on-tertiary": "#00363e", "primary-fixed-dim": "#adc7ff", outline: "#8b909f", "on-error": "#690005", "error-container": "#93000a", "tertiary-fixed-dim": "#55d7ed", "on-primary": "#002e68", "on-secondary": "#003914", "primary-container": "#1a73e8", "on-tertiary-container": "#000607", "tertiary-fixed": "#9eefff", tertiary: "#55d7ed", "surface-container-high": "#262a2f", "secondary-fixed-dim": "#6ddd81", surface: "#101418", secondary: "#6ddd81", primary: "#adc7ff", "on-primary-container": "#ffffff", "inverse-primary": "#005bc0", "on-background": "#dfe3e8", "on-primary-fixed": "#001a41", "surface-container-highest": "#31353a", background: "#101418", error: "#ffb4ab"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {xl: "32px", margin: "20px", lg: "24px", md: "16px", sm: "8px", xs: "4px", base: "4px", gutter: "16px"}, fontFamily: {"body-md": ["Work Sans"], "label-md": ["Work Sans"], "headline-md": ["Manrope"], "body-lg": ["Work Sans"], "label-sm": ["Work Sans"], "headline-sm": ["Manrope"], "body-sm": ["Work Sans"], "label-lg": ["Work Sans"], "headline-lg": ["Manrope"]}, fontSize: {"body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}], "label-md": ["12px", {lineHeight: "16px", letterSpacing: "0.5px", fontWeight: "500"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "body-lg": ["18px", {lineHeight: "28px", fontWeight: "400"}], "label-sm": ["11px", {lineHeight: "16px", letterSpacing: "0.5px", fontWeight: "500"}], "headline-sm": ["20px", {lineHeight: "28px", fontWeight: "600"}], "body-sm": ["14px", {lineHeight: "20px", fontWeight: "400"}], "label-lg": ["14px", {lineHeight: "20px", letterSpacing: "0.1px", fontWeight: "600"}], "headline-lg": ["32px", {lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700"}]}}}};</script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #e0e0e0;
+      border-radius: 10px;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container/30">
+<!-- Top AppBar -->
+<header class="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md font-manrope font-bold text-lg docked full-width top-0 sticky z-50 border-b border-gray-200 dark:border-gray-800 flex justify-between items-center px-5 py-3 w-full">
+<div class="text-xl font-extrabold text-blue-600 dark:text-blue-400 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="water_drop">water_drop</span>
+<span>Jal-Sanchay</span>
+</div>
+<div class="active:scale-95 transition-transform">
+<img alt="User profile photo" class="w-9 h-9 rounded-full border-2 border-primary/10 shadow-sm" data-alt="close up of a friendly professional person smiling for a profile avatar high quality studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG4wNHTimSXgUR97WogbtsJJDFgHVH98wcZw8qDnUBz6PTzNKTufiXhGHwP4BozCUpt0TNFq-OVIczn47FZ5KX0FRyKiEc0PwjwZownnAQ8M8OFfMJY-uaxUGcngcX8vJvF3jcxkffwdlOFN3RaBt97mjk3F-AC4QesQdFIhp2U2UOXfXV9QGnSaYmBcrRstVqxgILnaL6wU-ZYV44HvlcjPfRKFkSS94yM1iA7diWHzfvxU66crisScEKdwaajRCU_ld6uzBoLoU"/>
+</div>
+</header>
+<main class="px-margin pt-lg pb-32 max-w-md mx-auto">
+<!-- Screen Header -->
+<div class="mb-lg">
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-xs">Insights &amp; Tips</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Master the art of water stewardship.</p>
+</div>
+<!-- Educational Bento Grid -->
+<div class="grid grid-cols-2 gap-gutter mb-xl">
+<!-- Runoff Card -->
+<div class="col-span-2 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-[0_4px_12px_rgba(26,115,232,0.04)] active:scale-95 transition-all">
+<div class="relative h-40">
+<img alt="Rainwater Runoff" class="w-full h-full object-cover" data-alt="clean rainwater running down a modern glass roof into a sleek gutter system during a gentle rain shower" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBik0MLsMO4VdJE0Mrrm9xLlM_RsEwLbr6xvaxQscCsTLze4SfnbT3rYfS6b4jWUHO5q4TA0_OevubF18FO17Ra5lae252e3HLwUWZ2iPkXlQEAaoc5zBfIjbLmaNlLSoVpjl9aN-LbOXY-19scrpv0yk2VNcAxsQLOJXAo51dG94b8DPU_d0ItIeFQwM22edCIwnNgHafQTgQtfOalKQCDSha_oTnOOcFPG5wX6wYPJgrpGue4WIh2mup_Hhr8_LnIhiqHAFxBoCk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-md left-md">
+<span class="bg-primary-container text-on-primary-container font-label-md text-label-md px-3 py-1 rounded-full mb-xs inline-block">Learning</span>
+<h3 class="font-headline-sm text-headline-sm text-white">Surface Runoff</h3>
+</div>
+</div>
+<div class="p-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Understand how much water flows off your roof and pavement during rain events.</p>
+<button class="flex items-center gap-2 text-primary font-label-lg hover:underline">
+<span>Read guide</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Catchment Card -->
+<div class="col-span-1 bg-surface-container-low border border-outline-variant rounded-xl p-md shadow-sm active:scale-95 transition-all">
+<div class="w-10 h-10 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container mb-md">
+<span class="material-symbols-outlined" data-icon="foundation">foundation</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-xs">Catchment</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Optimize your area for maximum yield.</p>
+</div>
+<!-- Soil Health Card -->
+<div class="col-span-1 bg-surface-container-low border border-outline-variant rounded-xl p-md shadow-sm active:scale-95 transition-all">
+<div class="w-10 h-10 rounded-lg bg-tertiary-container flex items-center justify-center text-on-tertiary mb-md">
+<span class="material-symbols-outlined" data-icon="nature">nature</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-xs">Soil Prep</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Better absorption through mulching.</p>
+</div>
+</div>
+<!-- Practical Tips List -->
+<div class="mb-lg">
+<div class="flex items-center justify-between mb-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Daily Stewardship</h2>
+<span class="font-label-md text-primary bg-primary-fixed px-2 py-0.5 rounded">8 Tips</span>
+</div>
+<div class="space-y-md">
+<!-- Tip 1 -->
+<div class="flex items-start gap-md p-md bg-surface-container-lowest rounded-xl border border-outline-variant hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<div class="bg-blue-50 text-blue-600 w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="filter_alt">filter_alt</span>
+</div>
+<div class="flex-grow">
+<h5 class="font-label-lg text-label-lg text-on-surface mb-xs group-hover:text-primary transition-colors">Clean Filter Screens</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Check your first-flush diverter and gutter screens for debris to prevent blockage.</p>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Tip 2 -->
+<div class="flex items-start gap-md p-md bg-surface-container-lowest rounded-xl border border-outline-variant hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<div class="bg-green-50 text-secondary w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+<div class="flex-grow">
+<h5 class="font-label-lg text-label-lg text-on-surface mb-xs group-hover:text-primary transition-colors">Evening Irrigation</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Water your garden after sunset to reduce evaporation and maximize absorption.</p>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Tip 3 -->
+<div class="flex items-start gap-md p-md bg-surface-container-lowest rounded-xl border border-outline-variant hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<div class="bg-amber-50 text-amber-600 w-10 h-10 rounded-full flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+</div>
+<div class="flex-grow">
+<h5 class="font-label-lg text-label-lg text-on-surface mb-xs group-hover:text-primary transition-colors">Tank Level Check</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Keep an eye on storage levels before major storm forecasts to manage overflow.</p>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Tip 4 (Eco Action) -->
+<div class="bg-on-secondary-container/5 rounded-xl p-md border border-secondary/20 relative overflow-hidden">
+<div class="flex items-center gap-sm mb-sm text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="eco" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="font-label-lg text-label-lg uppercase tracking-wider">Eco Booster</span>
+</div>
+<h5 class="font-label-lg text-label-lg mb-xs">Install a Rain Barrel</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Start small by collecting 50 gallons from a single downspout for your potted plants.</p>
+<button class="bg-secondary text-white px-4 py-2 rounded-full font-label-lg w-full flex items-center justify-center gap-2 hover:bg-on-secondary-container transition-colors shadow-sm">
+            Learn How
+            <span class="material-symbols-outlined text-[18px]" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Community Tip Card (Asymmetric Layout) -->
+<div class="bg-surface-container-high rounded-3xl p-lg flex flex-col gap-md relative overflow-hidden border border-white/50">
+<div class="flex -space-x-3">
+<img alt="Member 1" class="w-10 h-10 rounded-full border-2 border-white" data-alt="professional person portrait avatar circular" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwi8mhAiDPltfKA0uoswCrU-BmgQch1I2P1ky0DVk9Zxn7AsOgNIuY1W7g7RjoEtHsbOq1dMaWNHhtX1eFUnFMJrn2fO9FPjyBL1XPkXiOCoqe-9vq0rA33rQmMC32s5eUEdYq-C-UY3KyjZJJde0fQkXtFQ-TtVv_Lf_ESC0O4Oh2HvLDMdFdg99axqltfHfSGkv-ZRnMpRwX2gd3-EXM8ShW7pnZu5HsblRV_ZzmJu4OEwdkdulpK5momSEL5yR3NXjf-UdAeuY"/>
+<img alt="Member 2" class="w-10 h-10 rounded-full border-2 border-white" data-alt="professional person portrait avatar circular" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa_sak3DaCMOCLCbvrZbUHXZS84dzrG_Qenwf_gOBPyziSBItlf6jOkBcDgmHmIzKVHp9CxtyQ9PZHdqZ8BUI1c7o-u6SxZJq1XwHowjZmg-FnrzSeq3iaiP4WiWJFtwaKIOMO-AoItIOsOT3a5co0QC5OT5hKzJkv9woKhn-peb2fPccEeo309xtgwpSHjCtOONKCDllGods0ZIRmtjxTBk_27pjmpMGSo7kRzHFKwP1ZQJK-7waWQtu1obq-iAuaRxVWvPlMY7A"/>
+<img alt="Member 3" class="w-10 h-10 rounded-full border-2 border-white" data-alt="professional person portrait avatar circular" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_oMYTBPol6ivSiXCsutdQtj03XMjeQJtd3Pv2M_fd9gwQ2Nl7GX5iZi9FYSh0r3wZAeznzIptYXGTKZ3AR15dHFxIfr8mYzrA5vwWqe9n9hNEet8W7UnPC7KfLQfMjowzpUQVtKbTDrhcyTmngSWBD7M9qQxV8Wxslx-D02BQGSXjOGyPaDF63k6uhNdSD_TE4HMtdjvWyHs83cyYtI9Xo_-C9zK4Z8JngkQALnk5BUd9t0O290Yl5QsdRZpFQSksncfUjK3LBK8"/>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-label-md border-2 border-white">+42</div>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Community Wisdom</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Join 400+ local harvesters sharing regional climate tips.</p>
+</div>
+<button class="bg-white text-primary border border-primary-container px-6 py-3 rounded-2xl font-label-lg shadow-sm hover:bg-primary-container hover:text-white transition-all active:scale-95 text-center">
+        View Community Tips
+      </button>
+<!-- Background Decorative Element -->
+<div class="absolute -right-8 -bottom-8 w-24 h-24 bg-primary/5 rounded-full blur-2xl"></div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg border-t border-gray-200 dark:border-gray-800 shadow-[0_-4px_12px_rgba(26,115,232,0.04)] z-50">
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-5 py-1 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined mb-0.5" data-icon="dashboard">dashboard</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-5 py-1 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined mb-0.5" data-icon="add_circle">add_circle</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Add</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-5 py-1 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined mb-0.5" data-icon="history">history</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">History</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded-2xl px-5 py-1 active:scale-90 transition-all duration-150 ease-in-out" href="#">
+<span class="material-symbols-outlined mb-0.5" data-icon="lightbulb" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Tips</span>
+</a>
+</nav>
+</body></html>

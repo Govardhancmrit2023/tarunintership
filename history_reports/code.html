@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"surface-tint": "#adc7ff", "on-tertiary-fixed": "#001f24", "surface-bright": "#353a3e", "on-primary-fixed-variant": "#004493", "on-error-container": "#ffdad6", "outline-variant": "#414754", "on-secondary-fixed-variant": "#005320", "secondary-fixed": "#89fa9b", "inverse-on-surface": "#2d3135", "primary-fixed": "#d8e2ff", "inverse-surface": "#dfe3e8", "surface-variant": "#31353a", "on-tertiary-fixed-variant": "#004e59", "on-surface-variant": "#c1c6d6", "on-secondary-fixed": "#002108", "secondary-container": "#30a550", "on-secondary-container": "#003210", "on-surface": "#dfe3e8", "surface-container-lowest": "#0a0f13", "surface-container": "#1c2024", "surface-dim": "#101418", "tertiary-container": "#008393", "surface-container-low": "#181c20", "on-tertiary": "#00363e", "primary-fixed-dim": "#adc7ff", outline: "#8b909f", "on-error": "#690005", "error-container": "#93000a", "tertiary-fixed-dim": "#55d7ed", "on-primary": "#002e68", "on-secondary": "#003914", "primary-container": "#1a73e8", "on-tertiary-container": "#000607", "tertiary-fixed": "#9eefff", tertiary: "#55d7ed", "surface-container-high": "#262a2f", "secondary-fixed-dim": "#6ddd81", surface: "#101418", secondary: "#6ddd81", primary: "#adc7ff", "on-primary-container": "#ffffff", "inverse-primary": "#005bc0", "on-background": "#dfe3e8", "on-primary-fixed": "#001a41", "surface-container-highest": "#31353a", background: "#101418", error: "#ffb4ab"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {xl: "32px", margin: "20px", lg: "24px", md: "16px", sm: "8px", xs: "4px", base: "4px", gutter: "16px"}, fontFamily: {"body-md": ["Work Sans"], "label-md": ["Work Sans"], "headline-md": ["Manrope"], "body-lg": ["Work Sans"], "label-sm": ["Work Sans"], "headline-sm": ["Manrope"], "body-sm": ["Work Sans"], "label-lg": ["Work Sans"], "headline-lg": ["Manrope"]}, fontSize: {"body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}], "label-md": ["12px", {lineHeight: "16px", letterSpacing: "0.5px", fontWeight: "500"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "body-lg": ["18px", {lineHeight: "28px", fontWeight: "400"}], "label-sm": ["11px", {lineHeight: "16px", letterSpacing: "0.5px", fontWeight: "500"}], "headline-sm": ["20px", {lineHeight: "28px", fontWeight: "600"}], "body-sm": ["14px", {lineHeight: "20px", fontWeight: "400"}], "label-lg": ["14px", {lineHeight: "20px", letterSpacing: "0.1px", fontWeight: "600"}], "headline-lg": ["32px", {lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700"}]}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7f9ff;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #dfe3e8;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- TopAppBar Shell -->
+<header class="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 docked full-width top-0 sticky z-50 flex justify-between items-center px-5 py-3 w-full">
+<div class="text-xl font-extrabold text-blue-600 dark:text-blue-400 flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400" data-icon="water_drop">water_drop</span>
+<span class="font-headline-sm">Jal-Sanchay</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors rounded-full text-gray-500" data-icon="search">search</button>
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling environmentally conscious young woman with natural lighting and soft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARSaVvGb272whOIH7AwdAnHUZCYqbaIDeF6zZf9hoX0MVYoTS_7ySVtAFvJjcHyUXDqdQV3Qe6qFr4JccDRjI1HX1_HwHPG5h3h2-2JtdD6D78fsjB0dc3n-3UODF1mnceriMWum1a5G8j4wzu9RZjttpqfRQLHzRQAS1pr0xZpEyO01MRVIUMoKmdmDSp7xq0Y-25sGluDofv_rPIxtNF6_mZCS5vlKUbE5Eoqrqx27pnX5s2xLuBI8bKjF2ANpVYVRK3pwjr1rQ"/>
+</div>
+</div>
+</header>
+<main class="px-5 pt-6 pb-24 max-w-md mx-auto">
+<!-- Monthly Trend Chart Section -->
+<section class="mb-8">
+<h2 class="font-headline-md text-on-surface mb-4">Conservation Trends</h2>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 shadow-[0_4px_12px_rgba(26,115,232,0.04)]">
+<div class="flex items-end justify-between h-32 gap-2 mb-4">
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-12">
+<div class="absolute bottom-0 w-full bg-primary rounded-t-lg h-[40%] transition-all"></div>
+</div>
+<span class="font-label-sm text-on-surface-variant">Jan</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-20">
+<div class="absolute bottom-0 w-full bg-primary rounded-t-lg h-[65%] transition-all"></div>
+</div>
+<span class="font-label-sm text-on-surface-variant">Feb</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-28">
+<div class="absolute bottom-0 w-full bg-primary rounded-t-lg h-[85%] transition-all"></div>
+</div>
+<span class="font-label-sm text-on-surface-variant">Mar</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-24">
+<div class="absolute bottom-0 w-full bg-primary-container rounded-t-lg h-[100%] transition-all"></div>
+</div>
+<span class="font-label-sm text-primary font-bold">Apr</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-16">
+<div class="absolute bottom-0 w-full bg-surface-variant rounded-t-lg h-[10%] transition-all"></div>
+</div>
+<span class="font-label-sm text-on-surface-variant">May</span>
+</div>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant">
+<div>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-wider">Total Saved</p>
+<p class="font-headline-sm text-on-surface">2,450 Liters</p>
+</div>
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+<span class="font-label-lg">+12%</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Rainfall Records List -->
+<section>
+<div class="flex justify-between items-center mb-4">
+<h2 class="font-headline-sm text-on-surface">Rainfall History</h2>
+<button class="text-primary font-label-lg flex items-center gap-1 hover:bg-primary-fixed/30 px-3 py-1 rounded-full transition-colors">
+                    Filter
+                    <span class="material-symbols-outlined text-sm" data-icon="filter_list">filter_list</span>
+</button>
+</div>
+<div class="space-y-4">
+<!-- Record Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-center gap-4 hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing">cloudy_snowing</span>
+</div>
+<div class="flex-1">
+<p class="font-label-lg text-on-surface">Apr 14, 2024</p>
+<p class="font-body-sm text-on-surface-variant">Heavy Rain • 45 mins</p>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-primary">+340 L</p>
+<p class="font-label-sm text-on-surface-variant">Tank A</p>
+</div>
+</div>
+<!-- Record Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-center gap-4 hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="rainy">rainy</span>
+</div>
+<div class="flex-1">
+<p class="font-label-lg text-on-surface">Apr 10, 2024</p>
+<p class="font-body-sm text-on-surface-variant">Light Shower • 20 mins</p>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-primary">+120 L</p>
+<p class="font-label-sm text-on-surface-variant">Tank B</p>
+</div>
+</div>
+<!-- Record Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-center gap-4 hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="thunderstorm" data-weight="fill" style="font-variation-settings: 'FILL' 1;">thunderstorm</span>
+</div>
+<div class="flex-1">
+<p class="font-label-lg text-on-surface">Apr 02, 2024</p>
+<p class="font-body-sm text-on-surface-variant">Storm • 120 mins</p>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-primary">+890 L</p>
+<p class="font-label-sm text-on-surface-variant">All Tanks</p>
+</div>
+</div>
+<!-- Record Card 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-center gap-4 hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="cloudy_snowing">cloudy_snowing</span>
+</div>
+<div class="flex-1">
+<p class="font-label-lg text-on-surface">Mar 28, 2024</p>
+<p class="font-body-sm text-on-surface-variant">Moderate Rain • 35 mins</p>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-primary">+210 L</p>
+<p class="font-label-sm text-on-surface-variant">Tank A</p>
+</div>
+</div>
+<!-- Record Card 5 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 flex items-center gap-4 hover:bg-blue-50/50 transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="rainy">rainy</span>
+</div>
+<div class="flex-1">
+<p class="font-label-lg text-on-surface">Mar 22, 2024</p>
+<p class="font-body-sm text-on-surface-variant">Light Drizzle • 15 mins</p>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-primary">+55 L</p>
+<p class="font-label-sm text-on-surface-variant">Tank B</p>
+</div>
+</div>
+</div>
+<!-- Empty State Spacer -->
+<div class="h-8"></div>
+</section>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 left-0 w-full bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg border-t border-gray-200 dark:border-gray-800 shadow-[0_-4px_12px_rgba(26,115,232,0.04)] flex justify-around items-center px-4 py-3 pb-safe z-50">
+<div class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-5 py-1 hover:text-blue-500 active:scale-90 transition-all duration-150 ease-in-out cursor-pointer">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Dashboard</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-5 py-1 hover:text-blue-500 active:scale-90 transition-all duration-150 ease-in-out cursor-pointer">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Add</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded-2xl px-5 py-1 active:scale-90 transition-all duration-150 ease-in-out cursor-pointer">
+<span class="material-symbols-outlined" data-icon="history" data-weight="fill" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">History</span>
+</div>
+<div class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-5 py-1 hover:text-blue-500 active:scale-90 transition-all duration-150 ease-in-out cursor-pointer">
+<span class="material-symbols-outlined" data-icon="lightbulb">lightbulb</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Tips</span>
+</div>
+</nav>
+</body></html>
